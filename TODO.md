@@ -1,0 +1,30 @@
+# TODO List for Setting Up Library Management System
+
+- [x] Create directory structure (src/, public/, sql/, with subfolders src/models/, src/config/)
+- [x] Fix Usuario class: Change ORDER BY in leer() method from 'fecha_registro DESC' to 'id DESC'
+- [x] Create src/models/Usuario.php with the fixed Usuario class
+- [x] Create src/config/database.php for database connection
+- [x] Create public/index.php as basic entry point and integrate data loading
+- [x] Create sql/schema.sql with usuarios table schema including fecha_registro
+- [x] Test database connection and verify Usuario class functionality (5 users loaded successfully)
+- [x] Create src/models/Prestamo.php for loan management
+- [x] Update sql/schema.sql with prestamos table
+- [x] Modify public/index.php to route between users and loans based on ?accion parameter
+- [x] Create form_prestamo.php for loan creation/editing
+- [x] Create procesar_prestamo.php for loan processing
+- [x] Add loan return and delete functionality
+- [x] Add success/error message display
+- [x] Create public/js/app.js with enhanced JavaScript functionality
+- [x] Integrate custom JavaScript across all pages
+- [x] Create Libro.php model with full CRUD operations
+- [x] Update Prestamo.php model with additional validation methods
+- [x] Update database schema with editorial and anio_publicacion fields
+- [x] Create modular view files (inicio.php, libros.php, usuarios.php, prestamos.php)
+- [x] Create form views (form_libro.php, form_usuario.php, form_prestamo.php)
+- [x] Create processing files (procesar_libro.php, procesar_usuario.php)
+- [x] Update index.php to use session-based messaging and modular views
+- [x] Refactor index.php to use modular view system
+- [x] Test PHP syntax for core files (Usuario.php, database.php, index.php)
+- [x] Update README.md with comprehensive documentation
+- [x] Create Apache .htaccess configuration file for production deployment
+- [x] Create QUICKSTART.md with step-by-step setup guide
